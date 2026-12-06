@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="270" height="330" viewBox="0 0 270 330" role="img" aria-label="CasaBali — mattresses &amp; sleep — casabali.eu">
+<title>CasaBali — mattresses &amp; sleep — casabali.eu</title>
+<defs>
+  <clipPath id="clip"><path d="M12 0H270V330H12A12 12 0 0 1 0 318V12A12 12 0 0 1 12 0Z"/></clipPath>
+  <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#0B0F24"/><stop offset=".6" stop-color="#1D1A3F"/><stop offset="1" stop-color="#352552"/>
+  </linearGradient>
+  <linearGradient id="horizon" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#7A3E6E" stop-opacity="0"/><stop offset="1" stop-color="#7A3E6E" stop-opacity=".35"/>
+  </linearGradient>
+  <radialGradient id="lampglow"><stop offset="0" stop-color="#FFD98A" stop-opacity=".35"/><stop offset="1" stop-color="#FFD98A" stop-opacity="0"/></radialGradient>
+  <radialGradient id="warmglow"><stop offset="0" stop-color="#FFD98A" stop-opacity=".55"/><stop offset="1" stop-color="#FFD98A" stop-opacity="0"/></radialGradient>
+  <radialGradient id="accentglow"><stop offset="0" stop-color="#9DB4FF" stop-opacity=".6"/><stop offset="1" stop-color="#9DB4FF" stop-opacity="0"/></radialGradient>
+  <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#2E4472"/><stop offset="1" stop-color="#17203A"/>
+  </linearGradient>
+  <linearGradient id="interior" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#5A3D27"/><stop offset="1" stop-color="#2B1F1A"/>
+  </linearGradient>
+  <linearGradient id="night" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#3B4C8F"/><stop offset="1" stop-color="#1E2550"/>
+  </linearGradient>
+</defs>
+<style>
+.s{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif} .m{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace}
+.tw{animation:tw 3.4s ease-in-out infinite} @keyframes tw{0%,100%{opacity:.2}50%{opacity:1}}
+.flick{animation:flick 9s steps(1) infinite} @keyframes flick{0%{opacity:1}62%{opacity:.15}80%{opacity:1}}
+.glow{animation:glow 3.2s ease-in-out infinite} @keyframes glow{0%,100%{opacity:.55}50%{opacity:1}}
+.beacon{animation:beacon 1.6s steps(1) infinite} @keyframes beacon{50%{opacity:.1}}
+.zz{animation:zz 4.2s ease-in-out infinite backwards} @keyframes zz{0%{transform:translate(0,0);opacity:0}25%{opacity:1}100%{transform:translate(10px,-24px);opacity:0}}
+.sway{transform-box:fill-box;transform-origin:50% 0;animation:sway 2.6s ease-in-out infinite} @keyframes sway{0%,100%{transform:rotate(-12deg)}50%{transform:rotate(12deg)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<g clip-path="url(#clip)">
+
+<rect width="270" height="232" fill="url(#sky)"/>
+<rect y="150" width="270" height="82" fill="url(#horizon)"/>
+<circle cx="64.8" cy="16.0" r="0.8" fill="#E6EDF3" class="tw" style="animation-delay:0.5s"/><circle cx="19.7" cy="50.6" r="1.2" fill="#E6EDF3" class="tw" style="animation-delay:2.7s"/><circle cx="205.5" cy="29.7" r="0.9" fill="#E6EDF3" class="tw" style="animation-delay:0.9s"/><circle cx="47.9" cy="16.3" r="0.7" fill="#E6EDF3" class="tw" style="animation-delay:3.2s"/><circle cx="222.5" cy="97.6" r="1.1" fill="#E6EDF3" class="tw" style="animation-delay:0.7s"/><circle cx="84.4" cy="76.7" r="1.1" fill="#E6EDF3" class="tw" style="animation-delay:2.9s"/><circle cx="236.1" cy="14.1" r="1.0" fill="#E6EDF3" class="tw" style="animation-delay:2.3s"/><circle cx="136.6" cy="24.6" r="0.9" fill="#E6EDF3" class="tw" style="animation-delay:0.3s"/><circle cx="250.6" cy="104.4" r="0.9" fill="#E6EDF3" class="tw" style="animation-delay:1.0s"/><circle cx="243.8" cy="70.4" r="1.2" fill="#E6EDF3" class="tw" style="animation-delay:2.9s"/><circle cx="137.2" cy="52.0" r="1.0" fill="#E6EDF3" class="tw" style="animation-delay:1.5s"/><circle cx="44.9" cy="39.4" r="1.2" fill="#E6EDF3" class="tw" style="animation-delay:0.1s"/><circle cx="14.3" cy="76.7" r="0.7" fill="#E6EDF3" class="tw" style="animation-delay:1.8s"/><circle cx="127.3" cy="43.8" r="1.3" fill="#E6EDF3" class="tw" style="animation-delay:0.7s"/><circle cx="111.8" cy="27.5" r="1.0" fill="#E6EDF3" class="tw" style="animation-delay:0.9s"/><circle cx="96.7" cy="90.6" r="0.8" fill="#E6EDF3" class="tw" style="animation-delay:1.9s"/>
+<rect x="-10" y="186" width="46" height="46" fill="#16163A" /><rect x="30" y="175" width="40" height="57" fill="#16163A" /><rect x="73" y="185" width="41" height="47" fill="#16163A" /><rect x="113" y="174" width="37" height="58" fill="#16163A" /><rect x="151" y="190" width="27" height="42" fill="#16163A" /><rect x="177" y="135" width="31" height="97" fill="#16163A" /><rect x="206" y="191" width="46" height="41" fill="#16163A" /><rect x="251" y="172" width="44" height="60" fill="#16163A" />
+<rect y="232" width="270" height="10" fill="#2A2C42"/>
+<line x1="0" y1="232.5" x2="270" y2="232.5" stroke="#3D4062"/>
+<rect y="242" width="270" height="20" fill="#181A2B"/>
+<rect x="7.5" y="251" width="30" height="2" fill="#4A4D6A" /><rect x="52.5" y="251" width="30" height="2" fill="#4A4D6A" /><rect x="97.5" y="251" width="30" height="2" fill="#4A4D6A" /><rect x="142.5" y="251" width="30" height="2" fill="#4A4D6A" /><rect x="187.5" y="251" width="30" height="2" fill="#4A4D6A" /><rect x="232.5" y="251" width="30" height="2" fill="#4A4D6A" />
+
+
+<circle class="glow" cx="214" cy="52" r="30" fill="url(#accentglow)" opacity=".5"/>
+<path d="M214 37A15 15 0 1 0 214 67A20 20 0 0 1 214 37Z" fill="#F5EFD0" transform="rotate(-25 214 52)"/>
+<path d="M46 232V132Q46 104 74 104H198Q226 104 226 132V232Z" fill="#20264A"/>
+<text class="s" x="136" y="128" font-size="12" font-weight="700" letter-spacing="5" fill="#9DB4FF" text-anchor="middle">CASABALI</text>
+<text class="m" x="136" y="140" font-size="6.5" letter-spacing="2" fill="#7F8CC4" text-anchor="middle">SLEEP · MATTRESSES</text>
+<path d="M66 226V180A70 34 0 0 1 206 180V226Z" fill="url(#night)" stroke="#2D3666" stroke-width="3"/>
+<circle class="glow" cx="192" cy="200" r="20" fill="url(#warmglow)"/>
+<rect x="189" y="196" width="6" height="22" fill="#59639E"/><path d="M185 196H199L196 189H188Z" fill="#F3E3CF"/>
+<rect x="80" y="180" width="8" height="42" rx="2" fill="#6F7FC4"/>
+<rect x="86" y="208" width="98" height="12" rx="3" fill="#59639E"/>
+<rect x="88" y="198" width="94" height="12" rx="5" fill="#E3E8FF"/>
+<rect x="92" y="191" width="24" height="9" rx="4" fill="#FFFFFF"/>
+<path d="M114 197H180Q186 203 180 210H114Z" fill="#9DB4FF"/>
+<path d="M90 220V225M180 220V225" stroke="#3A4580" stroke-width="2"/>
+<text class="s zz" x="140" y="186" font-size="8" font-weight="700" fill="#DDE4FF">z</text>
+<text class="s zz" style="animation-delay:1.4s" x="148" y="178" font-size="10" font-weight="700" fill="#DDE4FF">z</text>
+<text class="s zz" style="animation-delay:2.8s" x="157" y="168" font-size="12" font-weight="700" fill="#DDE4FF">Z</text>
+<rect x="46" y="226" width="180" height="6" fill="#1A1F3E"/>
+
+
+<ellipse class="glow" cx="29" cy="190" rx="24" ry="40" fill="url(#lampglow)"/>
+<rect x="14" y="168" width="3" height="64" fill="#3A3F5C"/>
+<path d="M15.5 170Q16 160 27 160" fill="none" stroke="#3A3F5C" stroke-width="2.5"/>
+<rect x="23" y="158" width="11" height="4" rx="1" fill="#4A5070"/>
+<circle cx="28.5" cy="164" r="2.6" fill="#FFE7A3"/>
+
+
+<rect y="262" width="270" height="68" fill="#0D1117"/>
+<line x1="0" y1="262.5" x2="270" y2="262.5" stroke="#30363D"/>
+<rect x="18" y="276" width="3" height="48" rx="1.5" fill="#9DB4FF"/>
+<text class="s" x="30" y="288" font-size="15" font-weight="700" fill="#F0F6FC">CasaBali</text>
+<text class="m" x="30" y="305" font-size="9.5" fill="#8B949E" letter-spacing="1.2">MATTRESSES &amp; SLEEP</text>
+<text class="m" x="30" y="321" font-size="10.5" fill="#9DB4FF">casabali.eu ↗</text>
+
+</g>
+</svg>

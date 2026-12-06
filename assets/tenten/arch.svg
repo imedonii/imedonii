@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="270" height="330" viewBox="0 0 270 330" role="img" aria-label="TenTen Arch — interior architecture — arch.tenten.wtf">
+<title>TenTen Arch — interior architecture — arch.tenten.wtf</title>
+<defs>
+  <clipPath id="clip"><path d="M12 0H270V330H12A12 12 0 0 1 0 318V12A12 12 0 0 1 12 0Z"/></clipPath>
+  <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#0B0F24"/><stop offset=".6" stop-color="#1D1A3F"/><stop offset="1" stop-color="#352552"/>
+  </linearGradient>
+  <linearGradient id="horizon" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#7A3E6E" stop-opacity="0"/><stop offset="1" stop-color="#7A3E6E" stop-opacity=".35"/>
+  </linearGradient>
+  <radialGradient id="lampglow"><stop offset="0" stop-color="#FFD98A" stop-opacity=".35"/><stop offset="1" stop-color="#FFD98A" stop-opacity="0"/></radialGradient>
+  <radialGradient id="warmglow"><stop offset="0" stop-color="#FFD98A" stop-opacity=".55"/><stop offset="1" stop-color="#FFD98A" stop-opacity="0"/></radialGradient>
+  <radialGradient id="accentglow"><stop offset="0" stop-color="#D8C3A5" stop-opacity=".6"/><stop offset="1" stop-color="#D8C3A5" stop-opacity="0"/></radialGradient>
+  <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#2E4472"/><stop offset="1" stop-color="#17203A"/>
+  </linearGradient>
+  <linearGradient id="interior" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#5A3D27"/><stop offset="1" stop-color="#2B1F1A"/>
+  </linearGradient>
+  <linearGradient id="night" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#3B4C8F"/><stop offset="1" stop-color="#1E2550"/>
+  </linearGradient>
+</defs>
+<style>
+.s{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif} .m{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace}
+.tw{animation:tw 3.4s ease-in-out infinite} @keyframes tw{0%,100%{opacity:.2}50%{opacity:1}}
+.flick{animation:flick 9s steps(1) infinite} @keyframes flick{0%{opacity:1}62%{opacity:.15}80%{opacity:1}}
+.glow{animation:glow 3.2s ease-in-out infinite} @keyframes glow{0%,100%{opacity:.55}50%{opacity:1}}
+.beacon{animation:beacon 1.6s steps(1) infinite} @keyframes beacon{50%{opacity:.1}}
+.zz{animation:zz 4.2s ease-in-out infinite backwards} @keyframes zz{0%{transform:translate(0,0);opacity:0}25%{opacity:1}100%{transform:translate(10px,-24px);opacity:0}}
+.sway{transform-box:fill-box;transform-origin:50% 0;animation:sway 2.6s ease-in-out infinite} @keyframes sway{0%,100%{transform:rotate(-12deg)}50%{transform:rotate(12deg)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<g clip-path="url(#clip)">
+
+<rect width="270" height="232" fill="url(#sky)"/>
+<rect y="150" width="270" height="82" fill="url(#horizon)"/>
+<circle cx="37.7" cy="102.3" r="1.1" fill="#E6EDF3" class="tw" style="animation-delay:0.9s"/><circle cx="133.8" cy="56.1" r="1.0" fill="#E6EDF3" class="tw" style="animation-delay:2.7s"/><circle cx="27.0" cy="7.3" r="1.2" fill="#E6EDF3" class="tw" style="animation-delay:1.5s"/><circle cx="204.8" cy="4.2" r="0.9" fill="#E6EDF3" class="tw" style="animation-delay:2.5s"/><circle cx="62.9" cy="113.7" r="1.2" fill="#E6EDF3" class="tw" style="animation-delay:0.1s"/><circle cx="8.8" cy="66.8" r="1.3" fill="#E6EDF3" class="tw" style="animation-delay:1.3s"/><circle cx="59.6" cy="53.0" r="0.5" fill="#E6EDF3" class="tw" style="animation-delay:0.8s"/><circle cx="118.5" cy="61.5" r="0.7" fill="#E6EDF3" class="tw" style="animation-delay:0.8s"/><circle cx="60.2" cy="57.3" r="0.7" fill="#E6EDF3" class="tw" style="animation-delay:0.1s"/><circle cx="224.8" cy="68.5" r="1.0" fill="#E6EDF3" class="tw" style="animation-delay:0.6s"/><circle cx="266.0" cy="103.8" r="0.6" fill="#E6EDF3" class="tw" style="animation-delay:1.1s"/><circle cx="193.9" cy="86.5" r="1.2" fill="#E6EDF3" class="tw" style="animation-delay:1.4s"/><circle cx="222.8" cy="81.8" r="0.7" fill="#E6EDF3" class="tw" style="animation-delay:2.0s"/><circle cx="236.7" cy="102.2" r="0.9" fill="#E6EDF3" class="tw" style="animation-delay:2.0s"/><circle cx="11.2" cy="32.2" r="1.1" fill="#E6EDF3" class="tw" style="animation-delay:1.4s"/><circle cx="48.0" cy="67.7" r="1.1" fill="#E6EDF3" class="tw" style="animation-delay:2.3s"/>
+<rect x="-10" y="187" width="49" height="45" fill="#16163A" /><rect x="40" y="186" width="58" height="46" fill="#16163A" /><rect x="94" y="169" width="51" height="63" fill="#16163A" /><rect x="146" y="162" width="27" height="70" fill="#16163A" /><rect x="167" y="147" width="45" height="85" fill="#16163A" /><rect x="215" y="151" width="51" height="81" fill="#16163A" /><rect x="262" y="160" width="36" height="72" fill="#16163A" />
+<rect y="232" width="270" height="10" fill="#2A2C42"/>
+<line x1="0" y1="232.5" x2="270" y2="232.5" stroke="#3D4062"/>
+<rect y="242" width="270" height="20" fill="#181A2B"/>
+<rect x="7.5" y="251" width="30" height="2" fill="#4A4D6A" /><rect x="52.5" y="251" width="30" height="2" fill="#4A4D6A" /><rect x="97.5" y="251" width="30" height="2" fill="#4A4D6A" /><rect x="142.5" y="251" width="30" height="2" fill="#4A4D6A" /><rect x="187.5" y="251" width="30" height="2" fill="#4A4D6A" /><rect x="232.5" y="251" width="30" height="2" fill="#4A4D6A" />
+
+
+<rect x="62" y="120" width="160" height="112" fill="#1C2033"/>
+<rect x="74" y="134" width="136" height="98" fill="url(#glass)"/>
+<rect x="74" y="200" width="136" height="32" fill="#F6D9A8" opacity=".1"/>
+<circle class="glow" cx="91" cy="164" r="18" fill="url(#warmglow)"/><line x1="91" y1="134" x2="91" y2="152" stroke="#D8C3A5" stroke-width="1"/><path d="M84 158L87 152H95L98 158Z" fill="#D8C3A5"/><circle class="glow" cx="125" cy="164" r="18" fill="url(#warmglow)"/><line x1="125" y1="134" x2="125" y2="152" stroke="#D8C3A5" stroke-width="1"/><path d="M118 158L121 152H129L132 158Z" fill="#D8C3A5"/>
+<rect x="149" y="148" width="22" height="16" fill="none" stroke="#D8C3A5" stroke-width="1"/>
+<path d="M152 160V151H160V156H168" fill="none" stroke="#D8C3A5" stroke-width=".8"/>
+<path d="M146 210L172 202" stroke="#D8C3A5" stroke-width="2"/><path d="M150 209V232M168 203V232" stroke="#D8C3A5" stroke-width="1"/>
+<rect x="180" y="150" width="26" height="82" fill="#0F1628" opacity=".7"/>
+<line x1="200" y1="186" x2="200" y2="200" stroke="#D8C3A5" stroke-width="2"/>
+<line x1="108" y1="134" x2="108" y2="232" stroke="#0E1222" stroke-width="2.5"/><line x1="142" y1="134" x2="142" y2="232" stroke="#0E1222" stroke-width="2.5"/><line x1="176" y1="134" x2="176" y2="232" stroke="#0E1222" stroke-width="2.5"/>
+<path d="M90 140L104 134M90 150L108 142" stroke="#fff" stroke-opacity=".08" stroke-width="3"/>
+<rect x="62" y="120" width="160" height="14" fill="#14182A"/>
+<text class="s" x="142" y="130.5" font-size="8.5" font-weight="700" letter-spacing="3" fill="#D8C3A5" text-anchor="middle">TENTEN ARCH</text>
+<rect x="40" y="72" width="150" height="48" fill="#262C45"/>
+<rect x="48.0" y="84" width="16.75" height="22" fill="#F6D9A8" opacity=".9" class="" style="animation-delay:0s"/><rect x="64.75" y="84" width="16.75" height="22" fill="#F6D9A8" opacity=".9" class="" style="animation-delay:1s"/><rect x="81.5" y="84" width="16.75" height="22" fill="#F6D9A8" opacity=".9" class="flick" style="animation-delay:2s"/><rect x="98.25" y="84" width="16.75" height="22" fill="#F6D9A8" opacity=".9" class="" style="animation-delay:3s"/><rect x="115.0" y="84" width="16.75" height="22" fill="#F6D9A8" opacity=".9" class="" style="animation-delay:4s"/><rect x="131.75" y="84" width="16.75" height="22" fill="#F6D9A8" opacity=".9" class="" style="animation-delay:5s"/><rect x="148.5" y="84" width="16.75" height="22" fill="#F6D9A8" opacity=".9" class="flick" style="animation-delay:6s"/><rect x="165.25" y="84" width="16.75" height="22" fill="#F6D9A8" opacity=".9" class="" style="animation-delay:7s"/><line x1="64.8" y1="84" x2="64.8" y2="106" stroke="#262C45" stroke-width="2.5"/><line x1="81.5" y1="84" x2="81.5" y2="106" stroke="#262C45" stroke-width="2.5"/><line x1="98.2" y1="84" x2="98.2" y2="106" stroke="#262C45" stroke-width="2.5"/><line x1="115.0" y1="84" x2="115.0" y2="106" stroke="#262C45" stroke-width="2.5"/><line x1="131.8" y1="84" x2="131.8" y2="106" stroke="#262C45" stroke-width="2.5"/><line x1="148.5" y1="84" x2="148.5" y2="106" stroke="#262C45" stroke-width="2.5"/><line x1="165.2" y1="84" x2="165.2" y2="106" stroke="#262C45" stroke-width="2.5"/>
+<line x1="40" y1="72.5" x2="190" y2="72.5" stroke="#3A4262"/>
+<line x1="40" y1="120" x2="190" y2="120" stroke="#D8C3A5" stroke-width="2"/>
+<line x1="240" y1="232" x2="240" y2="206" stroke="#4A3A2E" stroke-width="3"/>
+<circle cx="240" cy="198" r="13" fill="#1F3B33" stroke="#2E5A4C"/>
+<rect x="232" y="224" width="16" height="8" fill="#2A2E44"/>
+
+
+<ellipse class="glow" cx="29" cy="190" rx="24" ry="40" fill="url(#lampglow)"/>
+<rect x="14" y="168" width="3" height="64" fill="#3A3F5C"/>
+<path d="M15.5 170Q16 160 27 160" fill="none" stroke="#3A3F5C" stroke-width="2.5"/>
+<rect x="23" y="158" width="11" height="4" rx="1" fill="#4A5070"/>
+<circle cx="28.5" cy="164" r="2.6" fill="#FFE7A3"/>
+
+
+<rect y="262" width="270" height="68" fill="#0D1117"/>
+<line x1="0" y1="262.5" x2="270" y2="262.5" stroke="#30363D"/>
+<rect x="18" y="276" width="3" height="48" rx="1.5" fill="#D8C3A5"/>
+<text class="s" x="30" y="288" font-size="15" font-weight="700" fill="#F0F6FC">TenTen Arch</text>
+<text class="m" x="30" y="305" font-size="9.5" fill="#8B949E" letter-spacing="1.2">INTERIOR ARCHITECTURE</text>
+<text class="m" x="30" y="321" font-size="10.5" fill="#D8C3A5">arch.tenten.wtf ↗</text>
+
+</g>
+</svg>
