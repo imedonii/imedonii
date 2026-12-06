@@ -69,16 +69,9 @@ const edon = {
  
 ### 🏢 Built for TenTen Group
  
-A group of brands across architecture, furniture, sleep, wellness and education. I built the group's custom CMS / admin panel and the websites below.
+Five companies — architecture, furniture, sleep, wellness and education — under one group. I built the group's custom CMS / admin panel and every site on this street.
  
-| Brand | What it is | Link |
-| :-- | :-- | :-- |
-| **TenTen Group** | Group landing page for all brands | [tenten.wtf ↗](https://tenten.wtf) |
-| **TenTen Home** | Furniture e-commerce | [home.tenten.wtf ↗](https://home.tenten.wtf) |
-| **TenTen Pharma** | Supplements e-commerce | [tenten-pharma.com ↗](https://tenten-pharma.com) |
-| **CasaBali** | Mattress and sleep brand | [casabali.eu ↗](https://casabali.eu) |
-| **TenTen Academy** | Architecture training academy | [tenten.academy ↗](https://tenten.academy) |
-| **TenTen Arch** | Interior architecture studio | [arch.tenten.wtf ↗](https://arch.tenten.wtf) |
+<p align="center"><a href="https://arch.tenten.wtf"><img src="./assets/tenten/arch.svg" width="270" alt="TenTen Arch — interior architecture — arch.tenten.wtf" /></a><a href="https://tenten.wtf"><img src="./assets/tenten/group.svg" width="270" alt="TenTen Group — the group behind five companies — tenten.wtf" /></a><a href="https://home.tenten.wtf"><img src="./assets/tenten/home.svg" width="270" alt="TenTen Home — furniture — home.tenten.wtf" /></a><br><a href="https://casabali.eu"><img src="./assets/tenten/casabali.svg" width="270" alt="CasaBali — mattresses and sleep — casabali.eu" /></a><a href="https://tenten-pharma.com"><img src="./assets/tenten/pharma.svg" width="270" alt="TenTen Pharma — supplements and wellness — tenten-pharma.com" /></a><a href="https://tenten.academy"><img src="./assets/tenten/academy.svg" width="270" alt="TenTen Academy — architecture training — tenten.academy" /></a></p>
  
 ---
  
